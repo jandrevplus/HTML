@@ -28,4 +28,4 @@ This project is a survey form designed to collect information about programming 
 
 **Status:** In progress 🚧
 
-**Author:** Jandrevplus
+**Author:** jandrevplus
