@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <title>Mi formulario</title>
+    </head>
+
+    <body>
+    <h1 id="title">Mi formulario</h1>
+    <p id="description">Gracias por dedicar tu tiempo a consultar mi formulario.</p>
+    <form id="survey-form">
+    <label id="name-label">Nombre</label>
+    <input required id="name" type="text" placeholder="Introduce tu nombre" /><br>
+    <label id="email-label">Email</label>
+    <input required id="email" type="email" placeholder="Introduce tu email" /><br>
+    <label id="number-label">Edad (opcional)</label>
+    <input id="number" type="number" min="5" max="135" placeholder="Edad"/><br><br>
+
+    <label for="dropdown">¿Qué opción describe mejor tu puesto actual?</label><br><br>
+    <select id="dropdown">
+        <option value="default">--Selecciona tu puesto actual--</option>
+        <option value="Student">Estudiante</option>
+        <option value="full-time-job">Trabajo a tiempo completo</option>
+        <option value="Student-work">Estudio y trabajo</option>
+        <option value="prefer-not-to-say">Prefiero no decirlo</option>
+        <option value="other">Otro</option>
+    </select>
+    <br><br>
+    <label for="experience-level">¿Qué nivel de experiencia tienes en programación?</label><br><br>
+    <input type="radio" id="beginner" name="level" value="beginner"/>
+    <label for="beginner">Soy principiante y estoy empezando</label>
+    <input type="radio" id="pre-intermediate" name="level" value="pre-intermediate"/>
+    <label for="pre-intermediate">Tengo conocimientos básicos</label>
+    <input type="radio" id="intermediate" name="level" value="intermediate"/>
+    <label for="intermediate">Tengo experiencia intermedia</label>
+    <input type="radio" id="advanced" name="level" value="advanced"/>
+    <label for="advanced">Tengo bastante experiencia</label>
+    <br><br>
+    <label for="tech-area">¿Qué área de la tecnología te interesa más?</label><br><br>
+    <select id="tech-area">
+        <option value="default">--Selecciona una opción--</option>
+        <option value="frontend-dev">Desarrollo web Frontend</option>
+        <option value="backend-dev">Desarrollo Backend</option>
+        <option value="fullstack-dev">Desarrollo Full Stack</option>
+        <option value="apps-dev">Desarrollo de aplicaciones móviles</option>
+        <option value="cybersecurity">Ciberseguridad</option>
+        <option value="machine-learning-ia">Inteligencia Artificial y Machine Learning</option>
+        <option value="other">Otro</option>
+        </select>
+        <br><br>
+        <label for="learning-technologies">¿Qué tecnologías te gustaría aprender o mejorar?</label><br><br>
+        <input type="checkbox" id="html-css" name="language-web" value="html-css"/>
+        <label for="html-css">HTML, CSS y JavaScript</label>
+        <input type="checkbox" id="py" name="language-py" value="py"/>
+        <label for="py">Python</label>
+        <input type="checkbox" id="java" name="language-java" value="java"/>
+        <label for="java">Java</label>
+        <input type="checkbox" id="sql-db" name="language-db" value="sql-db"/>
+        <label for="sql-db">SQL y bases de datos</label>
+        <input type="checkbox" id="react" name="framework-web" value="react"/>
+        <label for="react">React</label>
+        <input type="checkbox" id="git-github" name="repositories" value="git-github"/>
+        <label for="git-github">Git y GitHub</label>
+        <input type="checkbox" id="other" name="other" value="other"/>
+        <label for="other">Otros lenguajes o tecnologías</label>
+        <br><br>
+        <label for="comments">¿Algún comentario o sugerencia?</label><br><br>
+        <textarea id="comments" name="comments" rows="2" cols="20" placeholder="Introduce tu comentario..."></textarea><br>
+        <button id="submit" type="submit">Enviar</button>
+    </form>
+    </body>
+</html>
